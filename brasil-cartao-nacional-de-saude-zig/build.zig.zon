@@ -1,0 +1,16 @@
+.{
+    .name = .brasil_cartao_nacional_de_saude,
+    .version = "0.1.0",
+    .fingerprint = 0x800ba9e2c583760a, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
