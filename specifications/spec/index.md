@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Health Card (CNS) (Brazil)"
 identifier: brasil-cartao-nacional-de-saude
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Health Card (CNS) — Cartão Nacional de Saúde (CNS) |
 | Country | Brazil (Brasil), ISO 3166 code `BR` |
 | Slug | `brasil-cartao-nacional-de-saude` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`brasil-cartao-nacional-de-saude`](https://github.com/publicprojects-io/brasil-cartao-nacional-de-saude/tree/main/implementations/rust) (Rust) |
 

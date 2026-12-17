@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:brasil_cartao_nacional_de_saude, "~> 0.1.0"}
+    {:brasil_cartao_nacional_de_saude, "~> 0.1.1"}
   ]
 end
 ```

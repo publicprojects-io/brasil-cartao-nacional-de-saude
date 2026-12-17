@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Health Card (CNS) (Brazil)"
 identifier: brasil-cartao-nacional-de-saude
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -160,5 +160,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `brasil-cartao-nacional-de-saude` of `generator/defs/brasil-cartao-nacional-de-saude/defs/rust.rs` in the Rust
+The reference implementation is section `brasil-cartao-nacional-de-saude` of `brasil-cartao-nacional-de-saude/defs/rust.rs` in the Rust
 generator, emitted as the crate [`brasil-cartao-nacional-de-saude`](https://github.com/publicprojects-io/brasil-cartao-nacional-de-saude/tree/main/implementations/rust).

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `brasil_cartao_nacional_de_saude`:
 
 ```sh
-zig fetch --save=brasil_cartao_nacional_de_saude https://github.com/publicprojects-io/brasil-cartao-nacional-de-saude/releases/download/implementations/zig/v0.1.0/brasil-cartao-nacional-de-saude-with-zig-0.1.0.tar.gz
+zig fetch --save=brasil_cartao_nacional_de_saude https://github.com/publicprojects-io/brasil-cartao-nacional-de-saude/releases/download/implementations/zig/v0.1.1/brasil-cartao-nacional-de-saude-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:
