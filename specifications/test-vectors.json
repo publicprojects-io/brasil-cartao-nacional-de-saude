@@ -1,0 +1,51 @@
+{
+  "identifier": "brasil-cartao-nacional-de-saude",
+  "crate": "brasil-cartao-nacional-de-saude",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "700 0000 0000 0005",
+      "expected": "Ok",
+      "compact": "700000000000005"
+    },
+    {
+      "id": "TV-2",
+      "input": "700000000000006",
+      "expected": "Checksum",
+      "compact": "700000000000006"
+    },
+    {
+      "id": "TV-3",
+      "input": "300000000000005",
+      "expected": "Structure",
+      "compact": "300000000000005"
+    },
+    {
+      "id": "TV-4",
+      "input": "70000000000000",
+      "expected": "Length",
+      "compact": "70000000000000"
+    },
+    {
+      "id": "TV-5",
+      "input": "§00 0000 0000 0005",
+      "expected": "Characters",
+      "compact": "§00000000000005"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "700 0000 0000 0005",
+      "compact": "700000000000005"
+    }
+  ]
+}
